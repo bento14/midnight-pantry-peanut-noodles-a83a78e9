@@ -1,17 +1,12 @@
-# Midnight Chili-Peanut Noodles — Pantry Rescue Recipe Card
+# Midnight Chili-Peanut Noodles
 
-[![make.fun](https://make.fun/badge/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9.svg)](https://make.fun/c/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9)
-[![rank](https://make.fun/badge/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/bento14/midnight-pantry-peanut-noodles-a83a78e9/rank.svg)](https://make.fun/c/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9)
-[![reward](https://make.fun/badge/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/bento14/midnight-pantry-peanut-noodles-a83a78e9/reward.svg)](https://make.fun/c/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9)
+A midnight pantry rescue recipe card for
+[make.fun](https://make.fun/c/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9):
+one pot, nine minutes, exact 6 : 3 : 2 : 1 teaspoon ratio.
 
-Entry for the [make.fun bounty](https://make.fun/c/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9):
-a structured midnight pantry recipe card — ingredients, exact ratios,
-step-by-step method, one pro tip — judged head to head on usefulness,
-clarity and flavour.
+![make.fun](https://make.fun/badge/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9.svg)
+![rank](https://make.fun/badge/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/bento14/midnight-pantry-peanut-noodles-a83a78e9/rank.svg)
+![reward](https://make.fun/badge/u-tidy-panda-57-1115-midnight-pantry-rescue-recipe-a83a78e9/bento14/midnight-pantry-peanut-noodles-a83a78e9/reward.svg)
 
-`main.py` writes the card (chili-peanut noodles, sauce whisked in the
-eating bowl with hot noodle water so it never seizes) to
-`/output/entry.txt`. Candidate selection and the sliced-rubric gate are
-in `CANDIDATES.md`.
-
-Run: `python3 main.py`
+Run `python3 -P -s main.py`; it writes the 941-character card to
+`/output/entry.txt`.
